@@ -1,0 +1,97 @@
+EXAMPLE INTERACTIONS - Multi-Capability AI Assistant
+=====================================================
+
+--- EMAIL WRITER ---
+
+You: write email to my team about the Q3 results
+
+🎯 Routing to: EMAIL
+📧 Writing email: write email to my team about the Q3 results
+   Tone: professional
+
+======================================================================
+📧 EMAIL
+======================================================================
+Subject: Q3 Results Update
+
+Dear Team,
+
+I hope this message finds you well. I wanted to take a moment to share
+our Q3 results and reflect on the progress we've made together.
+
+[Body of email with highlights and next steps...]
+
+Best regards,
+[Your Name]
+======================================================================
+
+
+--- SMART SUMMARIZER ---
+
+You: summarize: Artificial intelligence is transforming industries worldwide.
+Companies are using AI for customer service, data analysis, and automation.
+Machine learning models identify patterns in large datasets.
+Natural language processing enables computers to understand human language.
+AI adoption is accelerating across all industries and business sizes.
+
+🎯 Routing to: SUMMARIZE
+
+============================================================
+📊 SUMMARY ANALYTICS
+============================================================
+  Original : 52 words, ~5 sentences
+  Summary  : 18 words
+  Reduction: 65.4%
+  Style    : Short
+------------------------------------------------------------
+SUMMARY
+------------------------------------------------------------
+AI is rapidly transforming industries by enabling automation, data analysis,
+and natural language understanding across businesses of all sizes.
+============================================================
+
+
+--- CHAT ASSISTANT ---
+
+You: what is machine learning?
+
+🎯 Routing to: CHAT
+💬 Response: Machine learning is a branch of artificial intelligence where
+systems learn from data to improve their performance without being
+explicitly programmed...
+
+You: can you give me a simple example?
+
+💬 Response: Sure! A great example is email spam filtering. The system learns
+from thousands of emails labeled as spam or not spam, and then
+automatically classifies new emails...
+
+
+--- TOOLS IN ACTION ---
+
+You: calculate 15% of 5000
+
+🔧 Using calculate...
+💬 Response: 15% of 5000 is 750.
+
+---
+
+You: what's the weather in Lahore?
+
+🔧 Using get_weather...
+💬 Response: The current weather in Lahore is: Warm, 32°C, Partly cloudy.
+
+---
+
+You: analyze the average of [85, 90, 78, 92, 88]
+
+🔧 Using analyze_data...
+💬 Response: The average of [85, 90, 78, 92, 88] is 86.6.
+
+---
+
+You: search for latest AI trends
+
+🔧 Using web_search...
+💬 Response: Based on recent search results: Latest AI trends include advanced
+reasoning models, multimodal AI, and the rise of AI agents...

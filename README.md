@@ -1,6 +1,6 @@
 # Multi-Capability AI Assistant
 
-A Python-based AI assistant that combines chat, email writing, text summarization, and multiple tools — built for the Agentic AI Bootcamp (atomcamp) Session 2 Assignment.
+A Python-based AI assistant that combines chat, email writing, text summarization, and multiple tools
 
 ## What It Does
 
